@@ -1,0 +1,12 @@
+{
+  "name": "compas-defi",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --check app.js && node --check config.js && node --check server.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
